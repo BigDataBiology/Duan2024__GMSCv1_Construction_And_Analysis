@@ -1,9 +1,8 @@
 # A catalogue of small proteins from the global microbiome
 
-This repository contains files and scripts to generate analysis and figures in the manuscript _A catalogue of small proteins from the global microbiome_:
+This repository contains files and scripts to generate analysis and figures in the manuscript _A catalog of small proteins from the global microbiome_:
 
-> Yiqian Duan, Celio Dias Santos-Junior, Thomas Sebastian Schmidt, Anthony Fullam, Breno L. S. de Almeida, Chengkai Zhu, Kuhn Michael, Xing-Ming Zhao, Peer Bork, Luis Pedro Coelho
-> bioRxiv 2023.12.27.573469; doi: https://doi.org/10.1101/2023.12.27.573469
+> Yiqian Duan, Célio Dias Santos-Júnior, Thomas Sebastian Schmidt, Anthony Fullam, Breno L. S. de Almeida, Chengkai Zhu, Michael Kuhn, Xing-Ming Zhao, Peer Bork, Luis Pedro Coelho. **A catalog of small proteins from the global microbiome.** _Nature Communications_ 15, 7563 (2024). doi: [10.1038/s41467-024-51894-6](https://doi.org/10.1038/s41467-024-51894-6)
 
 The results Global Microbial SMORFs Catalogue (GMSC) is available at https://gmsc.big-data-biology.org
 
